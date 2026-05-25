@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fitrah — Privacy Policy &amp; Terms of Service</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #0D1F12;
+      color: #D1D5DB;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0a1a0f;
+      border-bottom: 1px solid #2D4A33;
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    header .logo {
+      width: 44px; height: 44px;
+      background: #D4AF37;
+      border-radius: 12px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+    }
+    header h1 {
+      font-size: 20px;
+      font-weight: 700;
+      color: #F5F0E8;
+    }
+    header span {
+      font-size: 13px;
+      color: #6B7280;
+    }
+
+    .tabs {
+      display: flex;
+      border-bottom: 1px solid #2D4A33;
+      background: #0D1F12;
+      position: sticky;
+      top: 85px;
+      z-index: 9;
+    }
+    .tab-btn {
+      flex: 1;
+      padding: 14px 20px;
+      background: none;
+      border: none;
+      border-bottom: 2px solid transparent;
+      color: #6B7280;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: color 0.2s, border-color 0.2s;
+      text-align: center;
+      max-width: 240px;
+    }
+    .tab-btn.active {
+      color: #D4AF37;
+      border-bottom-color: #D4AF37;
+    }
+    .tab-btn:hover:not(.active) { color: #9CA3AF; }
+
+    main { max-width: 760px; margin: 0 auto; padding: 32px 24px 80px; }
+
+    .panel { display: none; }
+    .panel.active { display: block; }
+
+    .effective {
+      font-size: 13px;
+      color: #6B7280;
+      margin-bottom: 24px;
+    }
+    .effective a { color: #D4AF37; text-decoration: none; }
+    .effective a:hover { text-decoration: underline; }
+
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #D4AF37;
+      margin-top: 36px;
+      margin-bottom: 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #2D4A33;
+    }
+    h3 {
+      font-size: 12px;
+      font-weight: 700;
+      color: #9CA3AF;
+      margin-top: 20px;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+    }
+    p { font-size: 14px; color: #D1D5DB; margin-bottom: 12px; }
+
+    ul { list-style: none; margin-bottom: 12px; }
+    ul li {
+      font-size: 14px;
+      color: #D1D5DB;
+      padding: 5px 0 5px 20px;
+      position: relative;
+    }
+    ul li::before {
+      content: '•';
+      color: #D4AF37;
+      position: absolute;
+      left: 4px;
+    }
+
+    .callout {
+      border-left: 3px solid;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin: 16px 0;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+    .callout-title {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      margin-bottom: 8px;
+    }
+    .callout.info    { background: #1A2D20; border-color: #4ADE80; }
+    .callout.info .callout-title { color: #4ADE80; }
+    .callout.warning { background: #2D1515; border-color: #EF4444; }
+    .callout.warning .callout-title { color: #EF4444; }
+    .callout.gdpr    { background: #1A2D20; border-color: #D4AF37; }
+    .callout.gdpr .callout-title { color: #D4AF37; }
+    .callout.ccpa    { background: #1A2525; border-color: #4ADE80; }
+    .callout.ccpa .callout-title { color: #4ADE80; }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      border-radius: 10px;
+      overflow: hidden;
+      border: 1px solid #2D4A33;
+      margin: 16px 0;
+      font-size: 13px;
+    }
+    tr { background: #132318; border-bottom: 1px solid #2D4A33; }
+    tr:last-child { border-bottom: none; }
+    td { padding: 11px 14px; color: #D1D5DB; }
+    td:last-child { color: #9CA3AF; text-align: right; }
+
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid #2D4A33;
+      font-size: 12px;
+      color: #4B5563;
+      text-align: center;
+      line-height: 1.8;
+    }
+    footer a { color: #D4AF37; text-decoration: none; }
+
+    @media (max-width: 600px) {
+      header { padding: 14px 16px; }
+      header h1 { font-size: 17px; }
+      main { padding: 24px 16px 60px; }
+      .tab-btn { font-size: 13px; padding: 12px 10px; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">🛡</div>
+  <div>
+    <h1>Fitrah</h1>
+    <span>Privacy &amp; Legal</span>
+  </div>
+</header>
+
+<div class="tabs">
+  <button class="tab-btn active" onclick="showTab('privacy', this)">Privacy Policy</button>
+  <button class="tab-btn" onclick="showTab('tos', this)">Terms of Service</button>
+</div>
+
+<main>
+
+  <!-- ═══════════════════════════════════════════════════════
+       PRIVACY POLICY
+  ═══════════════════════════════════════════════════════ -->
+  <div id="privacy" class="panel active">
+
+    <p>This Privacy Policy explains how Fitrah ('we,' 'our,' or 'us') collects, uses, stores, and shares your personal information when you use the Fitrah mobile application. By using Fitrah, you agree to the practices described in this policy.</p>
+    <p class="effective">Effective Date: April 12, 2026 &nbsp;·&nbsp; Last Updated: April 12, 2026 &nbsp;·&nbsp; Contact: <a href="mailto:fitrahapp.info@gmail.com">fitrahapp.info@gmail.com</a></p>
+
+    <div class="callout info">
+      These documents cover both United States law (COPPA, FTC Act, CCPA) and the EU General Data Protection Regulation (GDPR). Sections marked [GDPR] apply specifically to users in the European Economic Area. If you have questions, contact us at <a href="mailto:fitrahapp.info@gmail.com" style="color:#4ADE80">fitrahapp.info@gmail.com</a>.
+    </div>
+
+    <div class="callout warning">
+      <div class="callout-title">Critical Disclaimer — Read Before Using Fitrah</div>
+      Fitrah is not a medical app, therapy service, or licensed counseling platform. The AI Advisor is an artificial intelligence — not a human, not a licensed therapist, and not a qualified Islamic scholar. Accountability coaches are peer volunteers, not licensed mental health professionals. Nothing in this app constitutes medical advice, religious rulings (fatawa), or professional counseling. If you are experiencing a mental health crisis, please contact a qualified professional or call 988 (Suicide &amp; Crisis Lifeline, US).
+    </div>
+
+    <h2>1. Information We Collect</h2>
+    <h3>1.1 Information you provide directly</h3>
+    <ul>
+      <li>Account information: name, email address, and password when you register.</li>
+      <li>Faith path selection: whether you have selected the Islamic, Christian, or Secular experience.</li>
+      <li>Assessment responses: frequency, duration, triggers, and life impact areas you disclose during onboarding.</li>
+      <li>Goal settings: daily usage limits and social media goals you configure.</li>
+      <li>Anchor verse or phrase: the personal phrase you enter during onboarding.</li>
+      <li>Daily check-in data: your self-reported status (clean, struggled, minor slip, or relapse) submitted each day.</li>
+      <li>Friction modal interactions: logs of when you tap the SOS or 'Need a Pause?' button.</li>
+      <li>Messages: the content of conversations between you and your assigned accountability coach.</li>
+      <li>AI Advisor conversations: messages you send to and receive from the AI Advisor feature.</li>
+      <li>App time limit configurations: the apps and daily limits you set in the Limits tab.</li>
+    </ul>
+
+    <h3>1.2 Information collected automatically</h3>
+    <ul>
+      <li>Screen time data: per-app daily usage statistics collected via Android UsageStatsManager. This requires explicit permission which you grant in Settings. This data is stored locally and synced to your account.</li>
+      <li>Device information: device type, operating system version, and app version.</li>
+      <li>Usage analytics: feature usage patterns, session duration, and navigation flow (anonymised).</li>
+      <li>Push notification interactions: whether you open or dismiss accountability reminders.</li>
+      <li>Crash reports and error logs: technical information to help us identify and fix bugs (via Firebase Crashlytics).</li>
+    </ul>
+
+    <h3>1.3 Payment information</h3>
+    <p>We use Stripe to process subscription payments. We do not store your credit card number, CVV, or full payment details on our servers. Stripe stores and processes payment data under their own privacy policy and PCI DSS compliance. We receive and store a Stripe customer ID and subscription status only.</p>
+
+    <div class="callout gdpr">
+      <div class="callout-title">[GDPR — Special Category Data]</div>
+      Your faith path selection and addiction-related check-in data are 'special category' personal data under GDPR Article 9 (religious beliefs and health-adjacent data). We process this data only with your explicit consent, which you provide at onboarding. You may withdraw this consent at any time by deleting your account or contacting fitrahapp.info@gmail.com.
+    </div>
+
+    <h2>2. How We Use Your Information</h2>
+    <ul>
+      <li>To provide the core app features: streak tracking, milestone progression, check-in recording, screen time monitoring, and push notifications.</li>
+      <li>To operate the AI Advisor: your messages and streak data are sent to Anthropic's Claude API to generate responses. Anthropic processes this data as a data processor under our instructions.</li>
+      <li>To connect you with your accountability coach: your profile, check-in history, screen time data, and SOS trigger count are visible to your assigned coach.</li>
+      <li>To generate your weekly coach brief: an automated summary of your week is generated and shared with your coach every Sunday.</li>
+      <li>To process payments: we share necessary transaction data with Stripe.</li>
+      <li>To send push notifications: accountability reminders and limit alerts at times you configure.</li>
+      <li>To improve the app: anonymised, aggregated usage data helps us understand which features are working.</li>
+      <li>To communicate with you: transactional emails about your account, subscription, and support requests.</li>
+      <li>To comply with legal obligations and enforce these policies.</li>
+    </ul>
+
+    <div class="callout gdpr">
+      <div class="callout-title">[GDPR — Lawful Basis]</div>
+      For EU users, our lawful bases for processing are: (a) Consent — for special category data (faith path, addiction check-ins, AI advisor conversations); (b) Contract performance — for account creation, subscription management, and coach assignment; (c) Legitimate interests — for crash analytics and app improvement, where these do not override your rights.
+    </div>
+
+    <h2>3. Who We Share Your Data With</h2>
+    <p>We do not sell your personal data. We share it only with the following parties:</p>
+    <ul>
+      <li>Google Firebase / Firestore — Data storage, authentication, push notifications, crash analytics. Google acts as a data processor under our Data Processing Agreement. See: firebase.google.com/support/privacy</li>
+      <li>Stripe — Payment processing and subscription management. Stripe is an independent data controller for payment data. See: stripe.com/privacy</li>
+      <li>Anthropic — AI Advisor responses. Your messages and streak context are sent to Anthropic's API. We have reviewed Anthropic's data processing terms. See: anthropic.com/privacy</li>
+      <li>Your assigned coach — Your display name, current streak, check-in history (last 30 days), screen time data (last 7 days), SOS trigger count, and app limits are visible to your coach. Coaches are bound by a confidentiality agreement.</li>
+      <li>Law enforcement — If required by valid legal process, court order, or to protect the safety of users or the public.</li>
+    </ul>
+
+    <h2>4. Data Retention</h2>
+    <table>
+      <tr><td>Account and profile data</td><td>Until account deletion</td></tr>
+      <tr><td>Daily check-in records</td><td>Until account deletion</td></tr>
+      <tr><td>AI Advisor conversations</td><td>30 days rolling, then purged</td></tr>
+      <tr><td>Coach messages</td><td>Until account deletion or coach ends</td></tr>
+      <tr><td>Screen time data</td><td>90 days rolling</td></tr>
+      <tr><td>Friction / SOS events</td><td>Until account deletion</td></tr>
+      <tr><td>Payment records</td><td>7 years (legal requirement)</td></tr>
+      <tr><td>Crash logs and analytics</td><td>90 days</td></tr>
+    </table>
+
+    <h2>5. Your Privacy Rights</h2>
+    <h3>5.1 All users</h3>
+    <ul>
+      <li>Access: request a copy of the personal data we hold about you.</li>
+      <li>Correction: update inaccurate data in your profile settings.</li>
+      <li>Deletion: delete your account and all associated data via Settings &gt; Delete Account, or by emailing <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a>. Deletion is permanent and cannot be undone.</li>
+      <li>Opt-out of analytics: disable analytics tracking in Settings &gt; Privacy.</li>
+    </ul>
+
+    <div class="callout gdpr">
+      <div class="callout-title">[GDPR — Additional Rights for EU Users]</div>
+      If you are in the EEA, you additionally have the right to: (a) Data portability — request your data as a machine-readable JSON file; (b) Withdraw consent — for special category data at any time without affecting lawfulness of prior processing; (c) Object to processing — where we rely on legitimate interests; (d) Lodge a complaint — with your local supervisory authority (e.g. ICO in the UK, CNIL in France, BfDI in Germany). To exercise any GDPR right, email fitrahapp.info@gmail.com with subject line 'GDPR Request'.
+    </div>
+
+    <div class="callout ccpa">
+      <div class="callout-title">[CCPA — California Residents]</div>
+      You have the right to know what personal information we collect, request deletion, and opt out of the sale of personal information. We do not sell your personal information. To submit a CCPA request, email fitrahapp.info@gmail.com with subject line 'CCPA Request.' We will respond within 45 days.
+    </div>
+
+    <h2>6. Children's Privacy (COPPA)</h2>
+    <p>Fitrah is intended for users aged 18 and older. We do not knowingly collect personal information from anyone under 18. During onboarding, we require you to confirm your date of birth. If we discover that a user under 18 has created an account, we will immediately delete their data and close the account. If you believe a minor has signed up, please contact us at <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a>.</p>
+
+    <h2>7. Data Security</h2>
+    <p>We implement industry-standard security measures including: Firebase Security Rules restricting data access to authenticated account owners, encrypted data transmission via HTTPS/TLS, server-side API key management (no secrets stored in the app bundle), and Stripe's PCI DSS-compliant payment processing. No method of transmission or storage is 100% secure. In the event of a data breach affecting your personal information, we will notify you as required by applicable law.</p>
+
+    <h2>8. International Data Transfers</h2>
+    <p>Fitrah is operated from the United States. If you access Fitrah from the EU or other regions, your data will be transferred to and processed in the United States. Firebase (Google) and Stripe maintain Standard Contractual Clauses (SCCs) for EU data transfers. Anthropic processes data in the United States. By using Fitrah, EU users acknowledge this transfer.</p>
+
+    <h2>9. Changes to This Policy</h2>
+    <p>We may update this Privacy Policy from time to time. We will notify you of material changes via in-app notification at least 14 days before they take effect. Continued use of Fitrah after the effective date constitutes acceptance of the updated policy.</p>
+
+    <h2>10. Contact Us — Privacy</h2>
+    <ul>
+      <li>Email: <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a></li>
+      <li>GDPR requests: subject line 'GDPR Request'</li>
+      <li>CCPA requests: subject line 'CCPA Request'</li>
+      <li>Response time: within 30 days for standard requests, 72 hours for breach notifications</li>
+    </ul>
+
+    <footer>
+      Fitrah &nbsp;·&nbsp; Effective April 12, 2026 &nbsp;·&nbsp;
+      <a href="mailto:fitrahapp.info@gmail.com">fitrahapp.info@gmail.com</a>
+    </footer>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════
+       TERMS OF SERVICE
+  ═══════════════════════════════════════════════════════ -->
+  <div id="tos" class="panel">
+
+    <p>These Terms of Service ('Terms') govern your use of the Fitrah mobile application. By creating an account or using Fitrah, you agree to be bound by these Terms. Please read them carefully.</p>
+    <p class="effective">Effective Date: April 12, 2026 &nbsp;·&nbsp; Last Updated: April 12, 2026 &nbsp;·&nbsp; Contact: <a href="mailto:fitrahapp.info@gmail.com">fitrahapp.info@gmail.com</a></p>
+
+    <div class="callout warning">
+      <div class="callout-title">Read this carefully</div>
+      FITRAH IS NOT A MEDICAL SERVICE, THERAPY PLATFORM, OR LICENSED COUNSELING SERVICE. THE AI ADVISOR IS AN ARTIFICIAL INTELLIGENCE — NOT A HUMAN, NOT A THERAPIST, NOT A SCHOLAR. ACCOUNTABILITY COACHES ARE PEER VOLUNTEERS — NOT LICENSED MENTAL HEALTH PROFESSIONALS. NOTHING IN THIS APP CONSTITUTES MEDICAL ADVICE, FATAWA, OR PROFESSIONAL COUNSELING. IF YOU ARE IN CRISIS, CALL 988 (US SUICIDE &amp; CRISIS LIFELINE) OR YOUR LOCAL EMERGENCY SERVICES.
+    </div>
+
+    <h2>1. Eligibility</h2>
+    <p>You must be at least 18 years old to use Fitrah. By creating an account, you represent and warrant that you are 18 or older. We reserve the right to terminate accounts of users found to be under 18. Fitrah is intended for personal, non-commercial use.</p>
+
+    <h2>2. Your Account</h2>
+    <ul>
+      <li>You are responsible for maintaining the confidentiality of your account credentials.</li>
+      <li>You are responsible for all activity that occurs under your account.</li>
+      <li>You must provide accurate information during registration and keep it updated.</li>
+      <li>You may not share your account with another person.</li>
+      <li>You must notify us immediately of any unauthorised use of your account at <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a>.</li>
+      <li>We reserve the right to suspend or terminate accounts that violate these Terms.</li>
+    </ul>
+
+    <h2>3. Subscription and Billing</h2>
+    <h3>3.1 Subscription terms</h3>
+    <p>Fitrah is offered on a recurring subscription basis. Your subscription will automatically renew at the end of each billing period unless you cancel before the renewal date. The subscription price and billing frequency are displayed clearly during onboarding before you enter payment details.</p>
+    <h3>3.2 Cancellation</h3>
+    <p>You may cancel your subscription at any time through Settings &gt; Subscription &gt; Cancel, or by contacting <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a>. Cancellation takes effect at the end of the current billing period. You will retain access to Fitrah until that date. We do not provide partial refunds for unused time in a billing period.</p>
+    <h3>3.3 Refunds</h3>
+    <p>Refund requests submitted within 7 days of the initial subscription charge will be considered on a case-by-case basis. Contact <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a> with subject line 'Refund Request.' We comply with applicable consumer protection laws including the FTC's click-to-cancel requirements. Cancellation of your subscription is always available and is as easy as the sign-up process.</p>
+    <h3>3.4 Free trials</h3>
+    <p>Where a free trial is offered, it will be clearly disclosed before you enter payment details, including the trial duration and the amount that will be charged when the trial ends. You may cancel before the trial ends to avoid being charged.</p>
+
+    <h2>4. AI Advisor — Important Limitations</h2>
+    <div class="callout warning">
+      The AI Advisor ('AI') is powered by a large language model (Anthropic's Claude). It is an artificial intelligence, not a human being. It is not a licensed therapist, psychologist, imam, scholar, or medical professional. It does not have access to your full history between sessions. It can make mistakes. It should never be your only source of support.
+    </div>
+    <ul>
+      <li>The AI Advisor provides general guidance and spiritual encouragement only. It does not provide medical advice, psychological diagnoses, or religious rulings (fatawa).</li>
+      <li>If the AI says something that conflicts with established religious scholarship or seems harmful, do not follow it. Consult a qualified scholar or mental health professional.</li>
+      <li>The AI is not a substitute for professional help. If you are struggling with severe addiction, depression, or any mental health condition, please seek qualified professional support.</li>
+      <li>Your AI conversations are sent to Anthropic's servers to generate responses. See the Privacy Policy for details on how this data is handled.</li>
+      <li>We reserve the right to modify, suspend, or discontinue the AI Advisor feature at any time.</li>
+    </ul>
+
+    <h2>5. Accountability Coaches</h2>
+    <div class="callout info">
+      Accountability coaches on Fitrah are independent peer volunteers or contractors. They are not employees of Fitrah, and they are not licensed therapists, counselors, or religious authorities. Their role is peer accountability — checking in on your progress and offering encouragement. They cannot and should not provide therapy, medical advice, or binding religious rulings.
+    </div>
+    <ul>
+      <li>Coaches are bound by a confidentiality agreement and our Coach Code of Conduct.</li>
+      <li>Fitrah does not guarantee the availability of a coach. Coach assignment may take time.</li>
+      <li>You may request a coach change at any time through the Messages tab or by contacting support.</li>
+      <li>If a coach behaves inappropriately, contact us immediately at <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a>. We take coach misconduct seriously.</li>
+      <li>Fitrah is not liable for advice given by coaches, which is offered as peer support only.</li>
+      <li>Coach conversations are private between you and your coach. They are visible to Fitrah staff only in cases of reported misconduct or legal requirement.</li>
+    </ul>
+
+    <h2>6. Screen Time Monitoring</h2>
+    <p>Fitrah's screen time monitoring feature uses Android's UsageStatsManager API to read per-app daily usage statistics. This requires you to explicitly grant the 'Usage Stats' permission in Android Settings. You may revoke this permission at any time; doing so will disable screen time monitoring and related features. This feature is Android-only. On iOS, screen time monitoring is not available and this feature will be disabled.</p>
+
+    <h2>7. Acceptable Use</h2>
+    <p>You agree not to:</p>
+    <ul>
+      <li>Use Fitrah for any illegal purpose or in violation of any applicable laws.</li>
+      <li>Attempt to access another user's account or data.</li>
+      <li>Use the AI Advisor to generate harmful, deceptive, or illegal content.</li>
+      <li>Harass, threaten, or abuse your accountability coach or any other user.</li>
+      <li>Attempt to reverse-engineer, decompile, or interfere with the app.</li>
+      <li>Use automated tools to scrape data from or abuse our services.</li>
+      <li>Misrepresent your identity, age, or affiliation during onboarding or coaching.</li>
+    </ul>
+
+    <h2>8. Intellectual Property</h2>
+    <p>Fitrah and all its content, features, and functionality (including the app design, faith path content, AI system prompts, and gamification system) are owned by Fitrah and protected by intellectual property laws. You may not reproduce, distribute, or create derivative works from any part of Fitrah without our prior written permission. Your personal data belongs to you.</p>
+
+    <h2>9. Disclaimer of Warranties</h2>
+    <p>FITRAH IS PROVIDED "AS IS" AND "AS AVAILABLE" WITHOUT WARRANTIES OF ANY KIND, EXPRESS OR IMPLIED. WE DO NOT WARRANT THAT THE APP WILL BE UNINTERRUPTED, ERROR-FREE, OR FREE OF VIRUSES. WE DO NOT WARRANT THE ACCURACY OR COMPLETENESS OF ANY CONTENT, INCLUDING AI-GENERATED CONTENT. YOUR USE OF FITRAH IS AT YOUR OWN RISK.</p>
+
+    <h2>10. Limitation of Liability</h2>
+    <p>TO THE MAXIMUM EXTENT PERMITTED BY LAW, FITRAH AND ITS OFFICERS, EMPLOYEES, CONTRACTORS, AND COACHES SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF YOUR USE OF THE APP, INCLUDING DAMAGES ARISING FROM: RELIANCE ON AI ADVISOR CONTENT, COACH ADVICE, DATA LOSS, SUBSCRIPTION BILLING ERRORS, OR APP DOWNTIME. OUR TOTAL LIABILITY TO YOU SHALL NOT EXCEED THE AMOUNT YOU PAID TO US IN THE 3 MONTHS PRECEDING THE CLAIM.</p>
+
+    <h2>11. Mental Health &amp; Crisis Resources</h2>
+    <div class="callout warning">
+      <div class="callout-title">Crisis resources</div>
+      If you are experiencing thoughts of self-harm, suicide, or a mental health crisis, please stop using this app and contact a qualified professional immediately.<br><br>
+      US: 988 Suicide &amp; Crisis Lifeline (call or text 988)<br>
+      Crisis Text Line: text HOME to 741741<br>
+      International: findahelpline.com<br><br>
+      Fitrah is not designed to handle mental health crises. Our AI and coaches are not equipped to provide crisis intervention.
+    </div>
+
+    <h2>12. Governing Law and Disputes</h2>
+    <p>These Terms are governed by the laws of the United States and the state of Michigan. Any disputes arising from these Terms or your use of Fitrah shall first be attempted to be resolved through good-faith negotiation. If unresolved, disputes shall be submitted to binding arbitration in accordance with the rules of the American Arbitration Association, except that either party may seek injunctive relief in a court of competent jurisdiction. For EU users, nothing in this section limits your rights under applicable EU consumer protection laws.</p>
+
+    <h2>13. Changes to These Terms</h2>
+    <p>We may update these Terms from time to time. We will notify you of material changes via in-app notification at least 14 days before they take effect. Continued use of Fitrah after the effective date constitutes acceptance of the updated Terms. If you do not agree to the updated Terms, you must delete your account before they take effect.</p>
+
+    <h2>14. Contact Us — General</h2>
+    <ul>
+      <li>Email: <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a></li>
+      <li>Support: <a href="mailto:fitrahapp.info@gmail.com" style="color:#D4AF37">fitrahapp.info@gmail.com</a></li>
+      <li>Response time: within 5 business days for general inquiries</li>
+    </ul>
+
+    <footer>
+      Fitrah &nbsp;·&nbsp; Effective April 12, 2026 &nbsp;·&nbsp;
+      <a href="mailto:fitrahapp.info@gmail.com">fitrahapp.info@gmail.com</a>
+    </footer>
+  </div>
+
+</main>
+
+<script>
+  function showTab(id, btn) {
+    document.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+    document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
+    document.getElementById(id).classList.add('active');
+    btn.classList.add('active');
+  }
+</script>
+</body>
+</html>
